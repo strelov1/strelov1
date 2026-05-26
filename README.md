@@ -2,9 +2,9 @@
 
 **Ships AI agents. Owns the backend.**
 
-Backend engineer with 14 years of distributed-systems work, currently building three AI products solo from São Paulo. Available for contract.
+Backend engineer with 14 years of distributed-systems work, currently building three AI products solo. Available for contract.
 
-🇧🇷 Brazil · UTC-3 · [strelov1@gmail.com](mailto:strelov1@gmail.com)
+UTC-3 · [strelov1@gmail.com](mailto:strelov1@gmail.com)
 
 ---
 
