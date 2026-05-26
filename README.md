@@ -13,10 +13,10 @@ UTC-3 · [strelov1@gmail.com](mailto:strelov1@gmail.com)
 ### 🔍 [diffray.ai](https://diffray.ai) — Multi-agent code review
 30+ specialized AI agents analyze GitHub PRs for security, performance, and architectural issues. Founded, built, and shipping solo. Pipeline scoped each agent to a narrow responsibility to cut false positives.
 
-### 🤖 PrivatClaw — Self-service AI Telegram bot platform
+### 🤖 [PrivatClaw](https://privatclaw.com) — Self-service AI Telegram bot platform
 Non-technical users deploy their own AI bot in under three seconds. Full lifecycle from provisioning to billing on Fly.io + DynamoDB.
 
-### 📊 Telagon — Telegram analytics & ad marketplace
+### 📊 [Telagon](https://telagon.io) — Telegram analytics & ad marketplace
 Indexes **700K+ Telegram channels**. Agentic search (LLM with 8 tool calls), hybrid retrieval (Meilisearch + pgvector embeddings), ClickHouse OLAP. Stack: Go, PostgreSQL, Next.js.
 
 ---
