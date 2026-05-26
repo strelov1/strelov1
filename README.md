@@ -17,7 +17,7 @@ UTC-3 · [strelov1@gmail.com](mailto:strelov1@gmail.com)
 Non-technical users deploy their own AI bot in under three seconds. Full lifecycle from provisioning to billing on Fly.io + DynamoDB.
 
 ### 📊 [Telagon](https://telagon.io) — Telegram analytics & ad marketplace
-Indexes **1.4M+ Telegram channels**. Agentic search, hybrid retrieval, ClickHouse OLAP. Stack: Go, PostgreSQL, Meilisearch, pgvector, Next.js.
+Indexes **1.4M+ Telegram channels** and **613M+ messages**. Agentic search, hybrid retrieval, ClickHouse OLAP. Stack: Go, PostgreSQL, Meilisearch, pgvector, Next.js.
 
 ---
 
