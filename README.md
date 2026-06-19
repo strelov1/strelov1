@@ -19,6 +19,9 @@ Non-technical users deploy their own AI bot in under three seconds. Full lifecyc
 ### 📊 [Telagon](https://telagon.io) — Telegram analytics & ad marketplace
 Indexes **1.4M+ Telegram channels** and **613M+ messages**. Agentic search, hybrid retrieval, ClickHouse OLAP. Stack: Go, PostgreSQL, Meilisearch, pgvector, Next.js.
 
+### 💼 [freehire.dev](https://freehire.dev) — Open-source IT job aggregator
+Crawls **70+ sources** into one normalized, deduplicated, AI-enriched catalogue of **1.4M+ open postings**. Source parsers feed a pipeline that enriches each job via LLM. Stack: Go, Fiber, PostgreSQL, Meilisearch, Svelte.
+
 ---
 
 ## Open-source
