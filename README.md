@@ -4,8 +4,6 @@
 
 Backend engineer with 14 years of distributed-systems work, currently building three AI products solo. Available for contract.
 
----
-
 ## Open-source
 -  💼 [**freehire.me**](https://freehire.me) — Open-source job search engine
 Crawls **200+ sources** into one normalized, deduplicated, AI-enriched catalogue of **3.4M+ open postings**. Source parsers feed a pipeline that enriches each job via LLM. Stack: Go, Fiber, PostgreSQL, Meilisearch, Svelte.
@@ -24,8 +22,6 @@ Crawls **200+ sources** into one normalized, deduplicated, AI-enriched catalogue
 
 ---
 
----
-
 ## Shipping right now
 
 ### 🔍 [diffray.ai](https://diffray.ai) — Multi-agent code review
@@ -37,10 +33,6 @@ Non-technical users deploy their own AI bot in under three seconds. Full lifecyc
 ### 📊 [Telagon](https://telagon.io) — Telegram analytics & ad marketplace
 Indexes **1.4M+ Telegram channels** and **613M+ messages**. Agentic search, hybrid retrieval, ClickHouse OLAP. Stack: Go, PostgreSQL, Meilisearch, pgvector, Next.js.
 
-
-## Available for contract
-
-If you're building AI-native products and need someone who has shipped multi-agent systems in production and kept 10M users online at five-nines — let's talk.
 
 📩 [strelov1@gmail.com](mailto:strelov1@gmail.com)
 🔗 [linkedin.com/in/istrelov](https://linkedin.com/in/istrelov)
